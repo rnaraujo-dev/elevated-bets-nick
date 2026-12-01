@@ -1,14 +1,14 @@
 # Elevated Bets (Nick): a sports props analytics dashboard
 
-Elevated Bets is a full-stack analytics project that collects player prop lines from several sportsbooks, converts them to fair probabilities, compares books, and shows the results in a web dashboard for NBA and NFL (MLB in progress). This is my personal portfolio write-up of the parts I built: I built the data pipeline, the probability and projection models, the API, and the front end.
+Elevated Bets is a full-stack analytics project that collects player prop lines from several sportsbooks, converts them to fair probabilities, compares books, and shows the results in a web dashboard for NBA and NFL (MLB in progress). I built the data pipeline, the probability and projection models, the API, and the front end.
 
 This repo is a write-up of the project. It does not include live scrapers, scoring weights, credentials, or any pick history.
 
 ## Screenshots
 
-| Board | Player detail | Game lines |
-|---|---|---|
-| ![Board](docs/img/board.png) | ![Detail](docs/img/detail.png) | ![Game lines](docs/img/game-lines.png) |
+| Board | Player detail | Game lines | Game page |
+|---|---|---|---|
+| ![Board](board.png) | ![Detail](detail.png) | ![Game lines](game-lines.png) | ![Game](game.png) |
 
 ## Architecture
 
